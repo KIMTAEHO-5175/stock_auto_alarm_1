@@ -1,0 +1,204 @@
+{
+  "strategies": [
+    {
+      "id": "000660_best",
+      "code": "000660",
+      "name": "SK하이닉스",
+      "combo": "최고수익조합",
+      "enabled": true,
+      "buy": {
+        "min_trade_value": 100000000000,
+        "close_above_ma": 200,
+        "big_pct": 5,
+        "lookback": 5,
+        "depth_pct": 10,
+        "touch_ma": 20
+      },
+      "sell": {
+        "stop_pct": 2,
+        "setup_open_stop": true,
+        "take_profit_pct": 5,
+        "trail_mas": [
+          20
+        ]
+      }
+    },
+    {
+      "id": "000660_stable",
+      "code": "000660",
+      "name": "SK하이닉스",
+      "combo": "안정형조합",
+      "enabled": true,
+      "buy": {
+        "min_trade_value": 100000000000,
+        "close_above_ma": 200,
+        "ma_fast_over_slow": [
+          5,
+          20
+        ],
+        "big_pct": 5,
+        "lookback": 10,
+        "depth_pct": 20,
+        "touch_ma": 20
+      },
+      "sell": {
+        "stop_pct": 3,
+        "setup_open_stop": true,
+        "take_profit_pct": 5,
+        "trail_mas": [
+          5,
+          10
+        ]
+      }
+    },
+    {
+      "id": "126340_best",
+      "code": "126340",
+      "name": "비나텍",
+      "combo": "최고수익조합",
+      "enabled": true,
+      "buy": {
+        "min_trade_value_mcap_ref": "000660",
+        "big_pct": 5,
+        "lookback": 5,
+        "depth_pct": 20,
+        "touch_ma": 10
+      },
+      "sell": {
+        "stop_pct": 8,
+        "setup_open_stop": false,
+        "take_profit_pct": null,
+        "trail_mas": [
+          5,
+          10
+        ]
+      }
+    },
+    {
+      "id": "126340_stable",
+      "code": "126340",
+      "name": "비나텍",
+      "combo": "안정형조합",
+      "enabled": true,
+      "buy": {
+        "min_trade_value_mcap_ref": "000660",
+        "big_pct": 5,
+        "lookback": 5,
+        "depth_pct": 20,
+        "touch_ma": 10
+      },
+      "sell": {
+        "stop_pct": 5,
+        "setup_open_stop": true,
+        "take_profit_pct": 20,
+        "trail_mas": [
+          10
+        ]
+      }
+    },
+    {
+      "id": "010060_best",
+      "code": "010060",
+      "name": "OCI홀딩스",
+      "combo": "최고수익조합",
+      "enabled": true,
+      "buy": {
+        "min_trade_value_mcap_ref": "000660",
+        "close_above_ma": 200,
+        "ma_fast_over_slow": [
+          5,
+          20
+        ],
+        "big_pct": 5,
+        "lookback": 10,
+        "depth_pct": 20,
+        "bullish_candle": true,
+        "touch_ma": 5
+      },
+      "sell": {
+        "stop_pct": 8,
+        "setup_open_stop": true,
+        "take_profit_pct": 10,
+        "trail_mas": [
+          5,
+          10
+        ]
+      }
+    },
+    {
+      "id": "010060_stable",
+      "code": "010060",
+      "name": "OCI홀딩스",
+      "combo": "안정형조합",
+      "enabled": true,
+      "buy": {
+        "min_trade_value_mcap_ref": "000660",
+        "close_above_ma": 200,
+        "ma_fast_over_slow": [
+          5,
+          20
+        ],
+        "big_pct": 5,
+        "lookback": 10,
+        "depth_pct": 20,
+        "bullish_candle": true,
+        "touch_ma": 20
+      },
+      "sell": {
+        "stop_pct": 8,
+        "setup_open_stop": true,
+        "take_profit_pct": 10,
+        "trail_mas": [
+          5,
+          10
+        ]
+      }
+    },
+    {
+      "id": "002990_best",
+      "code": "002990",
+      "name": "금호건설",
+      "combo": "최고수익조합",
+      "enabled": true,
+      "buy": {
+        "min_trade_value_mcap_ref": "000660",
+        "close_above_ma": 60,
+        "big_pct": 5,
+        "lookback": 10,
+        "depth_pct": 10,
+        "touch_ma": 10
+      },
+      "sell": {
+        "stop_pct": 8,
+        "setup_open_stop": true,
+        "take_profit_pct": null,
+        "trail_mas": [
+          10
+        ]
+      }
+    },
+    {
+      "id": "002990_stable",
+      "code": "002990",
+      "name": "금호건설",
+      "combo": "안정형조합",
+      "enabled": true,
+      "buy": {
+        "min_trade_value_mcap_ref": "000660",
+        "big_pct": 5,
+        "lookback": 5,
+        "depth_pct": 10,
+        "bullish_candle": true,
+        "touch_ma": 5
+      },
+      "sell": {
+        "stop_pct": 3,
+        "setup_open_stop": true,
+        "take_profit_pct": 20,
+        "trail_mas": [
+          10
+        ]
+      }
+    }
+  ]
+}

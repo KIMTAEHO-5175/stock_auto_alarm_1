@@ -1,0 +1,110 @@
+{
+  "stocks": [
+    {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "buy_conditions": [
+        {
+          "id": "b_66d7e8da",
+          "type": "ma_disparity",
+          "enabled": true,
+          "params": {
+            "ma_period": 5,
+            "direction": "below",
+            "threshold_pct": 3
+          }
+        },
+        {
+          "id": "b_df3d285f",
+          "type": "volume_spike",
+          "enabled": true,
+          "params": {
+            "avg_period": 1,
+            "multiplier": 2
+          }
+        }
+      ],
+      "sell_conditions": [
+        {
+          "id": "s_4a34ae88",
+          "type": "price_target",
+          "enabled": true,
+          "params": {
+            "direction": "above",
+            "target_price": 2000000
+          }
+        },
+        {
+          "id": "s_6787f8e5",
+          "type": "price_target",
+          "enabled": true,
+          "params": {
+            "direction": "above",
+            "target_price": 2500000
+          }
+        },
+        {
+          "id": "s_152f3fc0",
+          "type": "price_target",
+          "enabled": true,
+          "params": {
+            "direction": "above",
+            "target_price": 3000000
+          }
+        }
+      ]
+    },
+    {
+      "code": "277810",
+      "name": "레인보우로보틱스",
+      "buy_conditions": [
+        {
+          "id": "b_66d7e8da",
+          "type": "ma_disparity",
+          "enabled": true,
+          "params": {
+            "ma_period": 5,
+            "direction": "below",
+            "threshold_pct": 3
+          }
+        },
+        {
+          "id": "b_df3d285f",
+          "type": "volume_spike",
+          "enabled": true,
+          "params": {
+            "avg_period": 1,
+            "multiplier": 2
+          }
+        }
+      ],
+      "sell_conditions": []
+    },
+    {
+      "code": "383800",
+      "name": "LX홀딩스",
+      "buy_conditions": [
+        {
+          "id": "b_66d7e8da",
+          "type": "ma_disparity",
+          "enabled": true,
+          "params": {
+            "ma_period": 5,
+            "direction": "below",
+            "threshold_pct": 3
+          }
+        },
+        {
+          "id": "b_df3d285f",
+          "type": "volume_spike",
+          "enabled": true,
+          "params": {
+            "avg_period": 1,
+            "multiplier": 2
+          }
+        }
+      ],
+      "sell_conditions": []
+    }
+  ]
+}

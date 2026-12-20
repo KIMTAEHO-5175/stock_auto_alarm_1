@@ -1,0 +1,787 @@
+{
+ "rank_date": "20261217",
+ "strategies": [
+  {
+   "id": "V005930",
+   "code": "005930",
+   "name": "삼성전자",
+   "combo": "60일선 위·10일선 눌림 / 손절8%·익절없음",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스피 거래량 2위",
+   "note": "조건 선정 백테스트(20251210~20261217): +56.2% / MDD -13.3% / 9회 3승"
+  },
+  {
+   "id": "V088350",
+   "code": "088350",
+   "name": "한화생명",
+   "combo": "10일선 눌림 / 손절5%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스피 거래량 3위",
+   "note": "조건 선정 백테스트(20251210~20261217): +81.3% / MDD -8.8% / 18회 7승"
+  },
+  {
+   "id": "V064400",
+   "code": "064400",
+   "name": "LG씨엔에스",
+   "combo": "10일선 눌림 / 손절8%·익절없음",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일 코스피 거래량 5위",
+   "note": "조건 선정 백테스트(20251210~20261217): +62.5% / MDD -30.6% / 12회 4승"
+  },
+  {
+   "id": "V014990",
+   "code": "014990",
+   "name": "인디에프",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스피 거래량 7위",
+   "note": "조건 선정 백테스트(20251119~20261217): +24.7% / MDD -14.1% / 13회 3승"
+  },
+  {
+   "id": "V000370",
+   "code": "000370",
+   "name": "한화손해보험",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스피 거래량 9위",
+   "note": "조건 선정 백테스트(20251210~20261217): +51.9% / MDD -9.5% / 21회 6승"
+  },
+  {
+   "id": "V035720",
+   "code": "035720",
+   "name": "카카오",
+   "combo": "200일선 위·5>20일선·20일선 눌림 / 손절3%·익절5%",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일 코스피 거래량 11위",
+   "note": "조건 선정 백테스트(20251210~20261217): +4.8% / MDD -0.0% / 1회 1승"
+  },
+  {
+   "id": "V066570",
+   "code": "066570",
+   "name": "LG전자",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스피 외국인 2위",
+   "note": "조건 선정 백테스트(20251210~20261217): +75.1% / MDD -9.1% / 13회 6승"
+  },
+  {
+   "id": "V055550",
+   "code": "055550",
+   "name": "신한지주",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스피 외국인 4위",
+   "note": "조건 선정 백테스트(20251210~20261217): +4.0% / MDD -19.7% / 11회 3승"
+  },
+  {
+   "id": "V000810",
+   "code": "000810",
+   "name": "삼성화재",
+   "combo": "10일선 눌림 / 손절5%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스피 외국인 5위",
+   "note": "조건 선정 백테스트(20251210~20261217): +15.8% / MDD -21.1% / 15회 5승"
+  },
+  {
+   "id": "V000150",
+   "code": "000150",
+   "name": "두산",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스피 외국인 6위",
+   "note": "조건 선정 백테스트(20251210~20261217): +39.4% / MDD -13.4% / 17회 4승"
+  },
+  {
+   "id": "V105560",
+   "code": "105560",
+   "name": "KB금융",
+   "combo": "200일선 위·20일선 눌림 / 손절2%·익절5%",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일 코스피 외국인 7위",
+   "note": "조건 선정 백테스트(20251210~20261217): +9.5% / MDD -4.4% / 4회 3승"
+  },
+  {
+   "id": "V012330",
+   "code": "012330",
+   "name": "현대모비스",
+   "combo": "200일선 위·5>20일선·20일선 눌림 반등 / 손절8%·익절10%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일 코스피 외국인 8위",
+   "note": "조건 선정 백테스트(20251210~20261217): +25.9% / MDD -4.7% / 5회 3승"
+  },
+  {
+   "id": "V419050",
+   "code": "419050",
+   "name": "삼기에너지솔루션즈",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스닥 거래량 1위",
+   "note": "조건 선정 백테스트(20251210~20261217): +23.9% / MDD -14.3% / 14회 4승"
+  },
+  {
+   "id": "V027360",
+   "code": "027360",
+   "name": "아주IB투자",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스닥 거래량 2위",
+   "note": "조건 선정 백테스트(20251210~20261217): +72.5% / MDD -13.5% / 27회 7승"
+  },
+  {
+   "id": "V090710",
+   "code": "090710",
+   "name": "휴림로봇",
+   "combo": "200일선 위·5>20일선·20일선 눌림 반등 / 손절8%·익절10%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일 코스닥 거래량 3위",
+   "note": "조건 선정 백테스트(20251208~20261217): +15.1% / MDD -6.4% / 3회 2승"
+  },
+  {
+   "id": "V025770",
+   "code": "025770",
+   "name": "한국정보통신",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스닥 거래량 6위",
+   "note": "조건 선정 백테스트(20251210~20261217): +20.9% / MDD -10.3% / 12회 4승"
+  },
+  {
+   "id": "V126640",
+   "code": "126640",
+   "name": "화신정공",
+   "combo": "10일선 눌림 / 손절5%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스닥 거래량 9위",
+   "note": "조건 선정 백테스트(20251210~20261217): +22.6% / MDD -26.6% / 16회 3승"
+  },
+  {
+   "id": "V136540",
+   "code": "136540",
+   "name": "윈스테크넷",
+   "combo": "200일선 위·20일선 눌림 / 손절2%·익절5%",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일 코스닥 거래량 10위",
+   "note": "조건 선정 백테스트(20251210~20261217): +2.5% / MDD -2.2% / 2회 1승"
+  },
+  {
+   "id": "V053800",
+   "code": "053800",
+   "name": "안랩",
+   "combo": "10일선 눌림 / 손절8%·익절없음",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일 코스닥 외국인 1위",
+   "note": "조건 선정 백테스트(20251210~20261217): +148.8% / MDD -21.4% / 12회 3승"
+  },
+  {
+   "id": "V437730",
+   "code": "437730",
+   "name": "삼현",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스닥 외국인 2위",
+   "note": "조건 선정 백테스트(20251210~20261217): +44.0% / MDD -17.0% / 26회 6승"
+  },
+  {
+   "id": "V347850",
+   "code": "347850",
+   "name": "디앤디파마텍",
+   "combo": "200일선 위·5>20일선·20일선 눌림 반등 / 손절8%·익절10%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일 코스닥 외국인 3위",
+   "note": "조건 선정 백테스트(20251210~20261217): +25.4% / MDD -6.2% / 4회 3승"
+  },
+  {
+   "id": "V059090",
+   "code": "059090",
+   "name": "미코",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스닥 외국인 4위",
+   "note": "조건 선정 백테스트(20251210~20261217): +57.4% / MDD -21.6% / 18회 7승"
+  },
+  {
+   "id": "V240810",
+   "code": "240810",
+   "name": "원익IPS",
+   "combo": "200일선 위·5>20일선·20일선 눌림 반등 / 손절8%·익절10%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일 코스닥 외국인 5위",
+   "note": "조건 선정 백테스트(20251210~20261217): +37.9% / MDD -10.6% / 11회 5승"
+  },
+  {
+   "id": "V456010",
+   "code": "456010",
+   "name": "아이씨티케이",
+   "combo": "10일선 눌림 / 손절8%·익절없음",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일 코스닥 외국인 6위",
+   "note": "조건 선정 백테스트(20251210~20261217): +94.7% / MDD -35.2% / 15회 5승"
+  },
+  {
+   "id": "V140410",
+   "code": "140410",
+   "name": "메지온",
+   "combo": "60일선 위·10일선 눌림 / 손절8%·익절없음",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스닥 외국인 7위",
+   "note": "조건 선정 백테스트(20251210~20261217): +41.4% / MDD -15.7% / 5회 3승"
+  },
+  {
+   "id": "V042510",
+   "code": "042510",
+   "name": "라온시큐어",
+   "combo": "200일선 위·5>20일선·5일선 눌림 반등 / 손절8%·익절10%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일 코스닥 외국인 8위",
+   "note": "조건 선정 백테스트(20251210~20261217): +26.9% / MDD -12.7% / 12회 6승"
+  },
+  {
+   "id": "V253590",
+   "code": "253590",
+   "name": "네오셈",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스닥 외국인 9위",
+   "note": "조건 선정 백테스트(20251210~20261217): +55.8% / MDD -16.1% / 24회 6승"
+  },
+  {
+   "id": "V310210",
+   "code": "310210",
+   "name": "보로노이",
+   "combo": "5일선 눌림 반등 / 손절3%·익절20%",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일 코스닥 외국인 10위",
+   "note": "조건 선정 백테스트(20251210~20261217): +39.3% / MDD -20.5% / 30회 6승"
+  },
+  {
+   "id": "V489790",
+   "code": "489790",
+   "name": "한화비전",
+   "combo": "10일선 눌림 / 손절8%·익절없음",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "보유 추적",
+   "note": "조건 선정 백테스트(20251208~20261215): +8.1% / MDD -36.7% / 16회 3승"
+  },
+  {
+   "id": "V058610",
+   "code": "058610",
+   "name": "에스피지",
+   "combo": "10일선 눌림 / 손절8%·익절없음",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "보유 추적",
+   "note": "조건 선정 백테스트(20251127~20261204): +29.9% / MDD -33.0% / 16회 3승"
+  }
+ ]
+}

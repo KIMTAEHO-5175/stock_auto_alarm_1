@@ -1,0 +1,44 @@
+{
+  "strategies": [
+    {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "label": "SK하이닉스 안정형",
+      "enabled": true,
+      "buy": {
+        "min_trade_value": 100000000000,
+        "close_above_ma": 200,
+        "ma_fast_over_slow": [5, 20],
+        "big_pct": 5,
+        "lookback": 10,
+        "depth_pct": 20,
+        "touch_ma": 20
+      },
+      "sell": {
+        "stop_pct": 3,
+        "setup_open_stop": true,
+        "take_profit_pct": 5,
+        "trail_mas": [5, 10]
+      }
+    },
+    {
+      "code": "126340",
+      "name": "비나텍",
+      "label": "비나텍 안정형",
+      "enabled": true,
+      "buy": {
+        "min_trade_value_mcap_ref": "000660",
+        "big_pct": 5,
+        "lookback": 5,
+        "depth_pct": 20,
+        "touch_ma": 10
+      },
+      "sell": {
+        "stop_pct": 5,
+        "setup_open_stop": true,
+        "take_profit_pct": 20,
+        "trail_mas": [10]
+      }
+    }
+  ]
+}

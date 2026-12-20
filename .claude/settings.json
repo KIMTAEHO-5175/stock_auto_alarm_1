@@ -1,0 +1,23 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe",
+            "args": [
+              "-NoProfile",
+              "-ExecutionPolicy",
+              "Bypass",
+              "-File",
+              "C:\\workspace\\stock_auto_alarm\\scripts\\session_health_check.ps1"
+            ],
+            "timeout": 15,
+            "statusMessage": "주식 알림 프로그램 상태 확인 중..."
+          }
+        ]
+      }
+    ]
+  }
+}

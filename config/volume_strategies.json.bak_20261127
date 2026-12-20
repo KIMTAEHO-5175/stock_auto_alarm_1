@@ -1,0 +1,4361 @@
+{
+ "rank_date": "20261126",
+ "top": {
+  "코스피": [
+   {
+    "rank": 1,
+    "code": "004540",
+    "name": "깨끗한나라",
+    "price": 1622.0,
+    "change_pct": 14.23,
+    "volume": 14111637
+   },
+   {
+    "rank": 2,
+    "code": "005930",
+    "name": "삼성전자",
+    "price": 171600.0,
+    "change_pct": 0.53,
+    "volume": 13119947
+   },
+   {
+    "rank": 5,
+    "code": "003490",
+    "name": "대한항공",
+    "price": 29700.0,
+    "change_pct": -6.16,
+    "volume": 3096827
+   },
+   {
+    "rank": 6,
+    "code": "010140",
+    "name": "삼성중공업",
+    "price": 13940.0,
+    "change_pct": -1.55,
+    "volume": 2626847
+   },
+   {
+    "rank": 7,
+    "code": "009830",
+    "name": "한화솔루션",
+    "price": 19180.0,
+    "change_pct": -1.44,
+    "volume": 2587729
+   },
+   {
+    "rank": 8,
+    "code": "018880",
+    "name": "한온시스템",
+    "price": 3035.0,
+    "change_pct": -2.88,
+    "volume": 2241703
+   },
+   {
+    "rank": 9,
+    "code": "006800",
+    "name": "미래에셋증권",
+    "price": 19930.0,
+    "change_pct": 6.52,
+    "volume": 2164484
+   },
+   {
+    "rank": 10,
+    "code": "047040",
+    "name": "대우건설",
+    "price": 9820.0,
+    "change_pct": -2.0,
+    "volume": 2153121
+   },
+   {
+    "rank": 11,
+    "code": "123690",
+    "name": "한국화장품",
+    "price": 7340.0,
+    "change_pct": 0.96,
+    "volume": 2130128
+   }
+  ],
+  "코스닥": [
+   {
+    "rank": 1,
+    "code": "027360",
+    "name": "아주IB투자",
+    "price": 2590.0,
+    "change_pct": 6.37,
+    "volume": 15401623
+   },
+   {
+    "rank": 2,
+    "code": "179530",
+    "name": "애드바이오텍",
+    "price": 867.0,
+    "change_pct": 5.99,
+    "volume": 11157967
+   },
+   {
+    "rank": 3,
+    "code": "321370",
+    "name": "센서뷰",
+    "price": 1272.0,
+    "change_pct": 18.33,
+    "volume": 10946838
+   },
+   {
+    "rank": 4,
+    "code": "100790",
+    "name": "미래에셋벤처투자",
+    "price": 18810.0,
+    "change_pct": 21.83,
+    "volume": 9468502
+   },
+   {
+    "rank": 5,
+    "code": "012860",
+    "name": "모베이스전자",
+    "price": 2125.0,
+    "change_pct": -2.07,
+    "volume": 8777907
+   },
+   {
+    "rank": 6,
+    "code": "090710",
+    "name": "휴림로봇",
+    "price": 6800.0,
+    "change_pct": -8.72,
+    "volume": 8423499
+   },
+   {
+    "rank": 7,
+    "code": "290690",
+    "name": "아리바이오홀딩스",
+    "price": 2410.0,
+    "change_pct": 18.72,
+    "volume": 8031246
+   },
+   {
+    "rank": 8,
+    "code": "261780",
+    "name": "아리바이오랩",
+    "price": 4585.0,
+    "change_pct": 29.89,
+    "volume": 7573265
+   },
+   {
+    "rank": 9,
+    "code": "282720",
+    "name": "금양그린파워",
+    "price": 10790.0,
+    "change_pct": 11.01,
+    "volume": 7409556
+   },
+   {
+    "rank": 10,
+    "code": "355390",
+    "name": "크라우드웍스",
+    "price": 581.0,
+    "change_pct": 29.11,
+    "volume": 7233823
+   }
+  ]
+ },
+ "overlap": [
+  "코스피 3위 SK하이닉스"
+ ],
+ "strategies": [
+  {
+   "id": "V004540_000660_best",
+   "code": "004540",
+   "name": "깨끗한나라",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스피 1위"
+  },
+  {
+   "id": "V004540_000660_stable",
+   "code": "004540",
+   "name": "깨끗한나라",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 1위"
+  },
+  {
+   "id": "V004540_126340_best",
+   "code": "004540",
+   "name": "깨끗한나라",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 1위"
+  },
+  {
+   "id": "V004540_126340_stable",
+   "code": "004540",
+   "name": "깨끗한나라",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 1위"
+  },
+  {
+   "id": "V004540_010060_best",
+   "code": "004540",
+   "name": "깨끗한나라",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 1위"
+  },
+  {
+   "id": "V004540_010060_stable",
+   "code": "004540",
+   "name": "깨끗한나라",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 1위"
+  },
+  {
+   "id": "V004540_002990_best",
+   "code": "004540",
+   "name": "깨끗한나라",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 1위"
+  },
+  {
+   "id": "V004540_002990_stable",
+   "code": "004540",
+   "name": "깨끗한나라",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 1위"
+  },
+  {
+   "id": "V005930_000660_best",
+   "code": "005930",
+   "name": "삼성전자",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스피 2위"
+  },
+  {
+   "id": "V005930_000660_stable",
+   "code": "005930",
+   "name": "삼성전자",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 2위"
+  },
+  {
+   "id": "V005930_126340_best",
+   "code": "005930",
+   "name": "삼성전자",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 2위"
+  },
+  {
+   "id": "V005930_126340_stable",
+   "code": "005930",
+   "name": "삼성전자",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 2위"
+  },
+  {
+   "id": "V005930_010060_best",
+   "code": "005930",
+   "name": "삼성전자",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 2위"
+  },
+  {
+   "id": "V005930_010060_stable",
+   "code": "005930",
+   "name": "삼성전자",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 2위"
+  },
+  {
+   "id": "V005930_002990_best",
+   "code": "005930",
+   "name": "삼성전자",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 2위"
+  },
+  {
+   "id": "V005930_002990_stable",
+   "code": "005930",
+   "name": "삼성전자",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 2위"
+  },
+  {
+   "id": "V003490_000660_best",
+   "code": "003490",
+   "name": "대한항공",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스피 5위"
+  },
+  {
+   "id": "V003490_000660_stable",
+   "code": "003490",
+   "name": "대한항공",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 5위"
+  },
+  {
+   "id": "V003490_126340_best",
+   "code": "003490",
+   "name": "대한항공",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 5위"
+  },
+  {
+   "id": "V003490_126340_stable",
+   "code": "003490",
+   "name": "대한항공",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 5위"
+  },
+  {
+   "id": "V003490_010060_best",
+   "code": "003490",
+   "name": "대한항공",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 5위"
+  },
+  {
+   "id": "V003490_010060_stable",
+   "code": "003490",
+   "name": "대한항공",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 5위"
+  },
+  {
+   "id": "V003490_002990_best",
+   "code": "003490",
+   "name": "대한항공",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 5위"
+  },
+  {
+   "id": "V003490_002990_stable",
+   "code": "003490",
+   "name": "대한항공",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 5위"
+  },
+  {
+   "id": "V010140_000660_best",
+   "code": "010140",
+   "name": "삼성중공업",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스피 6위"
+  },
+  {
+   "id": "V010140_000660_stable",
+   "code": "010140",
+   "name": "삼성중공업",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 6위"
+  },
+  {
+   "id": "V010140_126340_best",
+   "code": "010140",
+   "name": "삼성중공업",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 6위"
+  },
+  {
+   "id": "V010140_126340_stable",
+   "code": "010140",
+   "name": "삼성중공업",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 6위"
+  },
+  {
+   "id": "V010140_010060_best",
+   "code": "010140",
+   "name": "삼성중공업",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 6위"
+  },
+  {
+   "id": "V010140_010060_stable",
+   "code": "010140",
+   "name": "삼성중공업",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 6위"
+  },
+  {
+   "id": "V010140_002990_best",
+   "code": "010140",
+   "name": "삼성중공업",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 6위"
+  },
+  {
+   "id": "V010140_002990_stable",
+   "code": "010140",
+   "name": "삼성중공업",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 6위"
+  },
+  {
+   "id": "V009830_000660_best",
+   "code": "009830",
+   "name": "한화솔루션",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스피 7위"
+  },
+  {
+   "id": "V009830_000660_stable",
+   "code": "009830",
+   "name": "한화솔루션",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 7위"
+  },
+  {
+   "id": "V009830_126340_best",
+   "code": "009830",
+   "name": "한화솔루션",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 7위"
+  },
+  {
+   "id": "V009830_126340_stable",
+   "code": "009830",
+   "name": "한화솔루션",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 7위"
+  },
+  {
+   "id": "V009830_010060_best",
+   "code": "009830",
+   "name": "한화솔루션",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 7위"
+  },
+  {
+   "id": "V009830_010060_stable",
+   "code": "009830",
+   "name": "한화솔루션",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 7위"
+  },
+  {
+   "id": "V009830_002990_best",
+   "code": "009830",
+   "name": "한화솔루션",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 7위"
+  },
+  {
+   "id": "V009830_002990_stable",
+   "code": "009830",
+   "name": "한화솔루션",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 7위"
+  },
+  {
+   "id": "V018880_000660_best",
+   "code": "018880",
+   "name": "한온시스템",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스피 8위"
+  },
+  {
+   "id": "V018880_000660_stable",
+   "code": "018880",
+   "name": "한온시스템",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 8위"
+  },
+  {
+   "id": "V018880_126340_best",
+   "code": "018880",
+   "name": "한온시스템",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 8위"
+  },
+  {
+   "id": "V018880_126340_stable",
+   "code": "018880",
+   "name": "한온시스템",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 8위"
+  },
+  {
+   "id": "V018880_010060_best",
+   "code": "018880",
+   "name": "한온시스템",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 8위"
+  },
+  {
+   "id": "V018880_010060_stable",
+   "code": "018880",
+   "name": "한온시스템",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 8위"
+  },
+  {
+   "id": "V018880_002990_best",
+   "code": "018880",
+   "name": "한온시스템",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 8위"
+  },
+  {
+   "id": "V018880_002990_stable",
+   "code": "018880",
+   "name": "한온시스템",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 8위"
+  },
+  {
+   "id": "V006800_000660_best",
+   "code": "006800",
+   "name": "미래에셋증권",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스피 9위"
+  },
+  {
+   "id": "V006800_000660_stable",
+   "code": "006800",
+   "name": "미래에셋증권",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 9위"
+  },
+  {
+   "id": "V006800_126340_best",
+   "code": "006800",
+   "name": "미래에셋증권",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 9위"
+  },
+  {
+   "id": "V006800_126340_stable",
+   "code": "006800",
+   "name": "미래에셋증권",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 9위"
+  },
+  {
+   "id": "V006800_010060_best",
+   "code": "006800",
+   "name": "미래에셋증권",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 9위"
+  },
+  {
+   "id": "V006800_010060_stable",
+   "code": "006800",
+   "name": "미래에셋증권",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 9위"
+  },
+  {
+   "id": "V006800_002990_best",
+   "code": "006800",
+   "name": "미래에셋증권",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 9위"
+  },
+  {
+   "id": "V006800_002990_stable",
+   "code": "006800",
+   "name": "미래에셋증권",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 9위"
+  },
+  {
+   "id": "V047040_000660_best",
+   "code": "047040",
+   "name": "대우건설",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스피 10위"
+  },
+  {
+   "id": "V047040_000660_stable",
+   "code": "047040",
+   "name": "대우건설",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 10위"
+  },
+  {
+   "id": "V047040_126340_best",
+   "code": "047040",
+   "name": "대우건설",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 10위"
+  },
+  {
+   "id": "V047040_126340_stable",
+   "code": "047040",
+   "name": "대우건설",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 10위"
+  },
+  {
+   "id": "V047040_010060_best",
+   "code": "047040",
+   "name": "대우건설",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 10위"
+  },
+  {
+   "id": "V047040_010060_stable",
+   "code": "047040",
+   "name": "대우건설",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 10위"
+  },
+  {
+   "id": "V047040_002990_best",
+   "code": "047040",
+   "name": "대우건설",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 10위"
+  },
+  {
+   "id": "V047040_002990_stable",
+   "code": "047040",
+   "name": "대우건설",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 10위"
+  },
+  {
+   "id": "V123690_000660_best",
+   "code": "123690",
+   "name": "한국화장품",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스피 11위"
+  },
+  {
+   "id": "V123690_000660_stable",
+   "code": "123690",
+   "name": "한국화장품",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 11위"
+  },
+  {
+   "id": "V123690_126340_best",
+   "code": "123690",
+   "name": "한국화장품",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 11위"
+  },
+  {
+   "id": "V123690_126340_stable",
+   "code": "123690",
+   "name": "한국화장품",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 11위"
+  },
+  {
+   "id": "V123690_010060_best",
+   "code": "123690",
+   "name": "한국화장품",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 11위"
+  },
+  {
+   "id": "V123690_010060_stable",
+   "code": "123690",
+   "name": "한국화장품",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 11위"
+  },
+  {
+   "id": "V123690_002990_best",
+   "code": "123690",
+   "name": "한국화장품",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 11위"
+  },
+  {
+   "id": "V123690_002990_stable",
+   "code": "123690",
+   "name": "한국화장품",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스피 11위"
+  },
+  {
+   "id": "V027360_000660_best",
+   "code": "027360",
+   "name": "아주IB투자",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스닥 1위"
+  },
+  {
+   "id": "V027360_000660_stable",
+   "code": "027360",
+   "name": "아주IB투자",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 1위"
+  },
+  {
+   "id": "V027360_126340_best",
+   "code": "027360",
+   "name": "아주IB투자",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 1위"
+  },
+  {
+   "id": "V027360_126340_stable",
+   "code": "027360",
+   "name": "아주IB투자",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 1위"
+  },
+  {
+   "id": "V027360_010060_best",
+   "code": "027360",
+   "name": "아주IB투자",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 1위"
+  },
+  {
+   "id": "V027360_010060_stable",
+   "code": "027360",
+   "name": "아주IB투자",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 1위"
+  },
+  {
+   "id": "V027360_002990_best",
+   "code": "027360",
+   "name": "아주IB투자",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 1위"
+  },
+  {
+   "id": "V027360_002990_stable",
+   "code": "027360",
+   "name": "아주IB투자",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 1위"
+  },
+  {
+   "id": "V179530_000660_best",
+   "code": "179530",
+   "name": "애드바이오텍",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스닥 2위"
+  },
+  {
+   "id": "V179530_000660_stable",
+   "code": "179530",
+   "name": "애드바이오텍",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 2위"
+  },
+  {
+   "id": "V179530_126340_best",
+   "code": "179530",
+   "name": "애드바이오텍",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 2위"
+  },
+  {
+   "id": "V179530_126340_stable",
+   "code": "179530",
+   "name": "애드바이오텍",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 2위"
+  },
+  {
+   "id": "V179530_010060_best",
+   "code": "179530",
+   "name": "애드바이오텍",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 2위"
+  },
+  {
+   "id": "V179530_010060_stable",
+   "code": "179530",
+   "name": "애드바이오텍",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 2위"
+  },
+  {
+   "id": "V179530_002990_best",
+   "code": "179530",
+   "name": "애드바이오텍",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 2위"
+  },
+  {
+   "id": "V179530_002990_stable",
+   "code": "179530",
+   "name": "애드바이오텍",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 2위"
+  },
+  {
+   "id": "V321370_000660_best",
+   "code": "321370",
+   "name": "센서뷰",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스닥 3위"
+  },
+  {
+   "id": "V321370_000660_stable",
+   "code": "321370",
+   "name": "센서뷰",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 3위"
+  },
+  {
+   "id": "V321370_126340_best",
+   "code": "321370",
+   "name": "센서뷰",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 3위"
+  },
+  {
+   "id": "V321370_126340_stable",
+   "code": "321370",
+   "name": "센서뷰",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 3위"
+  },
+  {
+   "id": "V321370_010060_best",
+   "code": "321370",
+   "name": "센서뷰",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 3위"
+  },
+  {
+   "id": "V321370_010060_stable",
+   "code": "321370",
+   "name": "센서뷰",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 3위"
+  },
+  {
+   "id": "V321370_002990_best",
+   "code": "321370",
+   "name": "센서뷰",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 3위"
+  },
+  {
+   "id": "V321370_002990_stable",
+   "code": "321370",
+   "name": "센서뷰",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 3위"
+  },
+  {
+   "id": "V100790_000660_best",
+   "code": "100790",
+   "name": "미래에셋벤처투자",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스닥 4위"
+  },
+  {
+   "id": "V100790_000660_stable",
+   "code": "100790",
+   "name": "미래에셋벤처투자",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 4위"
+  },
+  {
+   "id": "V100790_126340_best",
+   "code": "100790",
+   "name": "미래에셋벤처투자",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 4위"
+  },
+  {
+   "id": "V100790_126340_stable",
+   "code": "100790",
+   "name": "미래에셋벤처투자",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 4위"
+  },
+  {
+   "id": "V100790_010060_best",
+   "code": "100790",
+   "name": "미래에셋벤처투자",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 4위"
+  },
+  {
+   "id": "V100790_010060_stable",
+   "code": "100790",
+   "name": "미래에셋벤처투자",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 4위"
+  },
+  {
+   "id": "V100790_002990_best",
+   "code": "100790",
+   "name": "미래에셋벤처투자",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 4위"
+  },
+  {
+   "id": "V100790_002990_stable",
+   "code": "100790",
+   "name": "미래에셋벤처투자",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 4위"
+  },
+  {
+   "id": "V012860_000660_best",
+   "code": "012860",
+   "name": "모베이스전자",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스닥 5위"
+  },
+  {
+   "id": "V012860_000660_stable",
+   "code": "012860",
+   "name": "모베이스전자",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 5위"
+  },
+  {
+   "id": "V012860_126340_best",
+   "code": "012860",
+   "name": "모베이스전자",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 5위"
+  },
+  {
+   "id": "V012860_126340_stable",
+   "code": "012860",
+   "name": "모베이스전자",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 5위"
+  },
+  {
+   "id": "V012860_010060_best",
+   "code": "012860",
+   "name": "모베이스전자",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 5위"
+  },
+  {
+   "id": "V012860_010060_stable",
+   "code": "012860",
+   "name": "모베이스전자",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 5위"
+  },
+  {
+   "id": "V012860_002990_best",
+   "code": "012860",
+   "name": "모베이스전자",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 5위"
+  },
+  {
+   "id": "V012860_002990_stable",
+   "code": "012860",
+   "name": "모베이스전자",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 5위"
+  },
+  {
+   "id": "V090710_000660_best",
+   "code": "090710",
+   "name": "휴림로봇",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스닥 6위"
+  },
+  {
+   "id": "V090710_000660_stable",
+   "code": "090710",
+   "name": "휴림로봇",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 6위"
+  },
+  {
+   "id": "V090710_126340_best",
+   "code": "090710",
+   "name": "휴림로봇",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 6위"
+  },
+  {
+   "id": "V090710_126340_stable",
+   "code": "090710",
+   "name": "휴림로봇",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 6위"
+  },
+  {
+   "id": "V090710_010060_best",
+   "code": "090710",
+   "name": "휴림로봇",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 6위"
+  },
+  {
+   "id": "V090710_010060_stable",
+   "code": "090710",
+   "name": "휴림로봇",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 6위"
+  },
+  {
+   "id": "V090710_002990_best",
+   "code": "090710",
+   "name": "휴림로봇",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 6위"
+  },
+  {
+   "id": "V090710_002990_stable",
+   "code": "090710",
+   "name": "휴림로봇",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 6위"
+  },
+  {
+   "id": "V290690_000660_best",
+   "code": "290690",
+   "name": "아리바이오홀딩스",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스닥 7위"
+  },
+  {
+   "id": "V290690_000660_stable",
+   "code": "290690",
+   "name": "아리바이오홀딩스",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 7위"
+  },
+  {
+   "id": "V290690_126340_best",
+   "code": "290690",
+   "name": "아리바이오홀딩스",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 7위"
+  },
+  {
+   "id": "V290690_126340_stable",
+   "code": "290690",
+   "name": "아리바이오홀딩스",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 7위"
+  },
+  {
+   "id": "V290690_010060_best",
+   "code": "290690",
+   "name": "아리바이오홀딩스",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 7위"
+  },
+  {
+   "id": "V290690_010060_stable",
+   "code": "290690",
+   "name": "아리바이오홀딩스",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 7위"
+  },
+  {
+   "id": "V290690_002990_best",
+   "code": "290690",
+   "name": "아리바이오홀딩스",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 7위"
+  },
+  {
+   "id": "V290690_002990_stable",
+   "code": "290690",
+   "name": "아리바이오홀딩스",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 7위"
+  },
+  {
+   "id": "V261780_000660_best",
+   "code": "261780",
+   "name": "아리바이오랩",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스닥 8위"
+  },
+  {
+   "id": "V261780_000660_stable",
+   "code": "261780",
+   "name": "아리바이오랩",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 8위"
+  },
+  {
+   "id": "V261780_126340_best",
+   "code": "261780",
+   "name": "아리바이오랩",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 8위"
+  },
+  {
+   "id": "V261780_126340_stable",
+   "code": "261780",
+   "name": "아리바이오랩",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 8위"
+  },
+  {
+   "id": "V261780_010060_best",
+   "code": "261780",
+   "name": "아리바이오랩",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 8위"
+  },
+  {
+   "id": "V261780_010060_stable",
+   "code": "261780",
+   "name": "아리바이오랩",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 8위"
+  },
+  {
+   "id": "V261780_002990_best",
+   "code": "261780",
+   "name": "아리바이오랩",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 8위"
+  },
+  {
+   "id": "V261780_002990_stable",
+   "code": "261780",
+   "name": "아리바이오랩",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 8위"
+  },
+  {
+   "id": "V282720_000660_best",
+   "code": "282720",
+   "name": "금양그린파워",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스닥 9위"
+  },
+  {
+   "id": "V282720_000660_stable",
+   "code": "282720",
+   "name": "금양그린파워",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 9위"
+  },
+  {
+   "id": "V282720_126340_best",
+   "code": "282720",
+   "name": "금양그린파워",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 9위"
+  },
+  {
+   "id": "V282720_126340_stable",
+   "code": "282720",
+   "name": "금양그린파워",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 9위"
+  },
+  {
+   "id": "V282720_010060_best",
+   "code": "282720",
+   "name": "금양그린파워",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 9위"
+  },
+  {
+   "id": "V282720_010060_stable",
+   "code": "282720",
+   "name": "금양그린파워",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 9위"
+  },
+  {
+   "id": "V282720_002990_best",
+   "code": "282720",
+   "name": "금양그린파워",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 9위"
+  },
+  {
+   "id": "V282720_002990_stable",
+   "code": "282720",
+   "name": "금양그린파워",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 9위"
+  },
+  {
+   "id": "V355390_000660_best",
+   "code": "355390",
+   "name": "크라우드웍스",
+   "combo": "SK하이닉스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 2,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     20
+    ]
+   },
+   "group": "전일거래량 코스닥 10위"
+  },
+  {
+   "id": "V355390_000660_stable",
+   "code": "355390",
+   "name": "크라우드웍스",
+   "combo": "SK하이닉스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "touch_ma": 20,
+    "min_trade_value_mcap_ref": "000660"
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 5,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 10위"
+  },
+  {
+   "id": "V355390_126340_best",
+   "code": "355390",
+   "name": "크라우드웍스",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 10위"
+  },
+  {
+   "id": "V355390_126340_stable",
+   "code": "355390",
+   "name": "크라우드웍스",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 10위"
+  },
+  {
+   "id": "V355390_010060_best",
+   "code": "355390",
+   "name": "크라우드웍스",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 10위"
+  },
+  {
+   "id": "V355390_010060_stable",
+   "code": "355390",
+   "name": "크라우드웍스",
+   "combo": "OCI홀딩스 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 20
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 10위"
+  },
+  {
+   "id": "V355390_002990_best",
+   "code": "355390",
+   "name": "크라우드웍스",
+   "combo": "금호건설 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 60,
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 10,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": null,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 10위"
+  },
+  {
+   "id": "V355390_002990_stable",
+   "code": "355390",
+   "name": "크라우드웍스",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 코스닥 10위"
+  },
+  {
+   "id": "V030210_002990_stable",
+   "code": "030210",
+   "name": "다올투자증권",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 (보유 추적)"
+  },
+  {
+   "id": "V267850_010060_best",
+   "code": "267850",
+   "name": "아시아나IDT",
+   "combo": "OCI홀딩스 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "close_above_ma": 200,
+    "ma_fast_over_slow": [
+     5,
+     20
+    ],
+    "big_pct": 5,
+    "lookback": 10,
+    "depth_pct": 20,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": true,
+    "take_profit_pct": 10,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 (보유 추적)"
+  },
+  {
+   "id": "V443670_126340_best",
+   "code": "443670",
+   "name": "에스피소프트",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 (보유 추적)"
+  },
+  {
+   "id": "V443670_126340_stable",
+   "code": "443670",
+   "name": "에스피소프트",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 (보유 추적)"
+  },
+  {
+   "id": "V002450_126340_best",
+   "code": "002450",
+   "name": "삼익악기",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 (보유 추적)"
+  },
+  {
+   "id": "V002450_126340_stable",
+   "code": "002450",
+   "name": "삼익악기",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 (보유 추적)"
+  },
+  {
+   "id": "V002450_002990_stable",
+   "code": "002450",
+   "name": "삼익악기",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 (보유 추적)"
+  },
+  {
+   "id": "V319400_126340_best",
+   "code": "319400",
+   "name": "현대무벡스",
+   "combo": "비나텍 최고수익조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 8,
+    "setup_open_stop": false,
+    "take_profit_pct": null,
+    "trail_mas": [
+     5,
+     10
+    ]
+   },
+   "group": "전일거래량 (보유 추적)"
+  },
+  {
+   "id": "V319400_126340_stable",
+   "code": "319400",
+   "name": "현대무벡스",
+   "combo": "비나텍 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 20,
+    "touch_ma": 10
+   },
+   "sell": {
+    "stop_pct": 5,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 (보유 추적)"
+  },
+  {
+   "id": "V319400_002990_stable",
+   "code": "319400",
+   "name": "현대무벡스",
+   "combo": "금호건설 안정형조합",
+   "enabled": true,
+   "buy": {
+    "min_trade_value_mcap_ref": "000660",
+    "big_pct": 5,
+    "lookback": 5,
+    "depth_pct": 10,
+    "bullish_candle": true,
+    "touch_ma": 5
+   },
+   "sell": {
+    "stop_pct": 3,
+    "setup_open_stop": true,
+    "take_profit_pct": 20,
+    "trail_mas": [
+     10
+    ]
+   },
+   "group": "전일거래량 (보유 추적)"
+  }
+ ]
+}
